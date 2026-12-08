@@ -1,0 +1,48 @@
+{
+  "logFile": "planner.log",
+  "stateFile": "planner-state.json",
+  "reportDirectory": "reports",
+  "defaultPlanningMode": "early",
+  "planning": {
+    "dayStart": "07:00",
+    "dayEnd": "23:30",
+    "maximumTaskHoursPerDay": 6,
+    "minimumTaskBlockMinutes": 30,
+    "maximumTaskBlockMinutes": 180,
+    "breakAfterMinutes": 120,
+    "breakDurationMinutes": 20,
+    "dailyReserveMinutes": 60,
+    "deadlineReserveDays": 1,
+    "periodReserveMinutes": 0
+  },
+  "priorities": {
+    "low": 10,
+    "normal": 20,
+    "high": 30,
+    "critical": 40
+  },
+  "defaultRoutines": [
+    {
+      "name": "Sleep",
+      "description": "Default sleep routine",
+      "days": [1, 2, 3, 4, 5, 6, 7],
+       "start": "23:30",
+       "end": "07:30",
+       "allowCrossingMidnight": true,
+       "minBlockMinutes": 0
+    },
+    {
+      "name": "Food",
+      "description": "Default food routine",
+      "days": [1, 2, 3, 4, 5, 6, 7],
+      "durationMinutes": 180,
+      "minBlockMinutes": 30
+    },
+    {
+      "name": "Household",
+      "description": "Default household routine",
+      "days": [1, 2, 3, 4, 5, 6, 7],
+      "durationMinutes": 60,
+      "minBlockMinutes": 30
+    }]
+  }
